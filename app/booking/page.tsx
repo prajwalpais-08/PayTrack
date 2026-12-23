@@ -66,7 +66,7 @@ export default async function BookingPage() {
                       {booking.booking_reference}
                     </td>
                     <td className="p-4">
-                      {booking.customers?.full_name ?? "Unknown"}
+                      {booking.customers?.[0]?.full_name ?? "Unknown"}
                     </td>
                     <td className="p-4">{booking.package_name}</td>
                     <td className="p-4">{booking.travel_date}</td>
